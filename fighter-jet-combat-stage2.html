@@ -716,7 +716,7 @@ function fly(dt){
   if(P.gnd){ groundStep(dt); return; }
 
   const fwd=V(0,0,-1).applyQuaternion(P.q), up=V(0,1,0).applyQuaternion(P.q), right=V(1,0,0).applyQuaternion(P.q);
-  const manualP=(keys.KeyW?1:0)-(keys.KeyS?1:0);
+  const manualP=(keys.KeyS?1:0)-(keys.KeyW?1:0);
   const manualR=(keys.KeyD?1:0)-(keys.KeyA?1:0), manualY=(keys.KeyE?1:0)-(keys.KeyQ?1:0);
   const manual=manualP||manualR||manualY;
 
@@ -1141,7 +1141,7 @@ function airContact(){
 }
 function groundStep(dt){
   const J=JETS[sel], G=GEAR[sel], fwd=V(0,0,-1).applyQuaternion(P.q);
-  const mP=(keys.KeyW?1:0)-(keys.KeyS?1:0), mR=(keys.KeyD?1:0)-(keys.KeyA?1:0), mY=(keys.KeyE?1:0)-(keys.KeyQ?1:0);
+  const mP=(keys.KeyS?1:0)-(keys.KeyW?1:0), mR=(keys.KeyD?1:0)-(keys.KeyA?1:0), mY=(keys.KeyE?1:0)-(keys.KeyQ?1:0);
   if(mP||mR||mY){ aim.lerp(fwd,1-Math.exp(-dt*6)).normalize(); mouse.x=W/2; mouse.y=H/2; }
   else if(!mouse.locked&&!keys.KeyC) aim.copy(V(mouse.x/W*2-1,-(mouse.y/H)*2+1,.5).unproject(camera).sub(camera.position).normalize());
   if(mouse.locked) rotateToward(aim,fwd,Math.max(0,aim.angleTo(fwd)-100*D2R));
