@@ -14,15 +14,15 @@ No build tools, servers, or installations required:
 ## 🛩️ Playable Aircraft Roster (9 Jets)
 Every aircraft features a custom sculpted 3D silhouette, authentic national wing roundels and tail flags, unique aerodynamic flight characteristics, and nation-specific cockpit radar aesthetics:
 
-| Aircraft | Nation | Generation | 
+| Aircraft | Nation | Generation |
 | :--- | :--- | :--- | :--- |
 | **F-16C Viper** | 🇺🇸 USA | `4TH GEN` |
-| **Su-27 Flanker** | 🇷🇺 Russia | `4TH GEN` | 
-| **Dassault Rafale** | 🇫🇷 France | `4.5 GEN` | 
-| **F-15EX Eagle II** | 🇺🇸 USA | `4.5 GEN` | 
+| **Su-27 Flanker** | 🇷🇺 Russia | `4TH GEN` |
+| **Dassault Rafale** | 🇫🇷 France | `4.5 GEN` |
+| **F-15EX Eagle II** | 🇺🇸 USA | `4.5 GEN` |
 | **F-22A Raptor** | 🇺🇸 USA | `5TH GEN` |
 | **Su-57 Felon** | 🇷🇺 Russia | `5TH GEN` |
-| **JAS 39 Gripen E** | 🇸🇪 Sweden | `4.5 GEN` | 
+| **JAS 39 Gripen E** | 🇸🇪 Sweden | `4.5 GEN` |
 | **MiG-29 Fulcrum** | 🇷🇺 Russia | `4TH GEN` |
 | **F/A-18E Super Hornet** | 🇺🇸 USA | `4.5 GEN` |
 
