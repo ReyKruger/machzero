@@ -6,7 +6,7 @@
 
 ## 🚀 How to Run
 No build tools, servers, or installations required:
-1. Go here: [link](Google.com)
+1. Go here: [MACHZERO](https://reykruger.github.io/machzero/)
 2. Have fun!
 
 ---
