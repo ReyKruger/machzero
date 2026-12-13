@@ -15,7 +15,7 @@ No build tools, servers, or installations required:
 Every aircraft features a custom sculpted 3D silhouette, authentic national wing roundels and tail flags, unique aerodynamic flight characteristics, and nation-specific cockpit radar aesthetics:
 
 | Aircraft | Nation | Generation |
-| :--- | :--- | :--- | :--- |
+| :--- | :--- | :--- |
 | **F-16C Viper** | 🇺🇸 USA | `4TH GEN` |
 | **Su-27 Flanker** | 🇷🇺 Russia | `4TH GEN` |
 | **Dassault Rafale** | 🇫🇷 France | `4.5 GEN` |
